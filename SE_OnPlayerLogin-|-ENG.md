@@ -25,7 +25,6 @@ public OnPlayerLogin(playerid)
 {
     //Your account loading
     cache_get_value_name_int(0, "ID", PlayerInfo[playerid][pID]);
-
     SE_OnPlayerLogin(playerid, PlayerInfo[playerid][pID]);
 }
 ```
