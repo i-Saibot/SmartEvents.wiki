@@ -22,9 +22,8 @@ native SE:SE_AddEvent(const name[], const callback[], bool:online);
 ## Примечание
 
 Для объявления коллбека используйте макрос `SE_Event:`:
-```pawn
-SE_Event:OnVipExpired(uid) { }     // offline — принимает uid
-SE_Event:OnMuteExpired(playerid) { } // online — принимает playerid
+```pawn  
+SE_Event:OnMuteExpired(playerid)
 ```
 
 ## Пример
@@ -48,9 +47,9 @@ public OnGameModeInit()
     }
 }
 
-SE_Event:OnVipExpired(uid)
+SE_Event:OnVipExpired(playerid)
 {
-    // uid игрока у которого истёк VIP
+    // playerid игрока у которого истёк VIP
 }
 
 SE_Event:OnMuteExpired(playerid)
