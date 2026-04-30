@@ -28,11 +28,11 @@ CMD:mutetime(playerid, params[])
         SendClientMessage(playerid, -1, "У игрока нет мута");
         return 1;
     }
-
     new seconds = SE_GetPlayerLeftTime(targetid, gPlayerMute);
     new string[64];
+
     SE_GetRemainingTimeString(seconds, string);
-    format(string, sizeof(string), "Осталось времени мута: %s", string);
+    format(string, sizeof(string), "Осталось времени мута: %s", string); (30 минут)
     SendClientMessage(playerid, -1, string);
     return 1;
 }
