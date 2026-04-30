@@ -1,1 +1,1 @@
-Home RU SmartEvents
+SmartEvents
