@@ -1,5 +1,5 @@
 ---
-#### Language: **English** | [Русский](Home SmartEvents RU)
+#### Language: **English** | [Русский](Home-RU-SmartEvents)
 ---
 
 * **[SE_SetLanguage](https://github.com/i-Saibot/SmartEvents/wiki/SE_SetLanguage-%7C-ENG)** - Sets the language for plugin messages.
