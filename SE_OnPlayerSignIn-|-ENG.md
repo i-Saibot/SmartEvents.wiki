@@ -21,6 +21,7 @@ native bool:SE_OnPlayerSignIn(playerid, uid);
 ## Example
 
 ```pawn
+// Player has registered
 public OnPlayerSignIn(playerid)
 {
     PlayerInfo[playerid][pID] = cache_insert_id();
