@@ -2,7 +2,7 @@
 #### Language: **English** | [Русский](Home-RU)
 ---
 
-* **[SE_SetLanguage](https://github.com/i-Saibot/SmartEvents/wiki/SE_SetLanguage-%7C-ENG)** - Sets the language for plugin messages.
+* **[SE_SetLanguage](https://github.com/i-Saibot/SmartEvents/wiki/SE_SetLanguage-%7C-ENG)** - Sets the language for messages.
 * **[SE_AddEvent](https://github.com/i-Saibot/SmartEvents/wiki/SE_AddEvent-%7C-ENG)** - Registers a new event type in the plugin.
 * **[SE_OnPlayerLogin](https://github.com/i-Saibot/SmartEvents/wiki/SE_OnPlayerLogin-%7C-ENG)** - Must be called after a player logs in.
 * **[SE_OnPlayerSignIn](https://github.com/i-Saibot/SmartEvents/wiki/SE_OnPlayerSignIn-%7C-ENG)** - Must be called after a player registers.
