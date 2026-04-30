@@ -21,7 +21,7 @@ native SE:SE_AddEvent(const name[], const callback[], bool:online);
 
 ## Примечание
 
-Для объявления коллбека используйте макрос `SE_Event:`:
+Для объявления коллбека используйте макрос `SE_Event:`
 ```pawn  
 SE_Event:OnMuteExpired(playerid)
 ```
