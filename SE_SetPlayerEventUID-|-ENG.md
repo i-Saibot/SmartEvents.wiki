@@ -38,8 +38,8 @@ CMD:givevip(playerid, params[])
     SendClientMessage(playerid, -1, "You gave VIP for 30 days to an offline player");
 }
 
-SE_Event:OnVipExpired(uid)
+SE_Event:OnVipExpired(playerid)
 {
-    printf("[SmartEvents] VIP expired for player with uid %d", uid);
+    printf("[SmartEvents] VIP expired for player with playerid %d", playerid);
 }
 ```
