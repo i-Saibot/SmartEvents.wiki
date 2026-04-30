@@ -32,7 +32,7 @@ CMD:mutetime(playerid, params[])
     new string[64];
 
     SE_GetRemainingTimeString(seconds, string);
-    format(string, sizeof(string), "Осталось времени мута: %s", string); (30 минут)
+    format(string, sizeof(string), "Осталось времени мута: %s", string); //(30 минут)
     SendClientMessage(playerid, -1, string);
     return 1;
 }
