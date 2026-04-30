@@ -36,7 +36,7 @@ CMD:givevip(playerid, params[])
     new uid = GetPlayerUID(targetid);
     new seconds = SE_DaysToSeconds(30); // 30 дней
     SE_SetPlayerEventUID(uid, gVip, seconds);
-    SendClientMessage(targetid, -1, "Вам выдан VIP на 30 дней");
+    SendClientMessage(playerid, -1, "Вы выдали VIP на 30 дней игроку оффлайн");
 }
 
 SE_Event:OnVipExpired(playerid)
