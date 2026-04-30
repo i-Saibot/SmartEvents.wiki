@@ -2,8 +2,6 @@
 #### Language: [English](SE_SetLanguage-%7C-ENG) | **Русский**
 ---
 
-# SE_SetLanguage
-
 Устанавливает язык для сообщений плагина.
 
 ```pawn
