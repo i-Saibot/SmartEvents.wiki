@@ -32,8 +32,8 @@ public OnGameModeInit()
 
 CMD:givevip(playerid, params[])
 {
-    // Ваш код
-    new uid = GetPlayerUID(targetid);
+    // Ваш код получения ID из бд игрока если он оффлайн
+
     new seconds = SE_DaysToSeconds(30); // 30 дней
     SE_SetPlayerEventUID(uid, gVip, seconds);
     SendClientMessage(playerid, -1, "Вы выдали VIP на 30 дней игроку оффлайн");
