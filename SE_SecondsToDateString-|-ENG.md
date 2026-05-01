@@ -24,14 +24,14 @@ native SE_SecondsToDateString(seconds, output[], const size = sizeof(output));
 ```pawn
 CMD:vipinfo(playerid, params[])
 {
-    // Your code to get player UID from DB if offline
-    if (!SE_IsPlayerEventActiveUID(uid, gVip))
+    // Your code
+    if (!SE_IsPlayerEventActive(targetid, gVip))
     {
         SendClientMessage(playerid, -1, "Player does not have VIP");
         return 1;
     }
 
-    new seconds = SE_GetPlayerLeftTimeUID(uid, gVip);
+    new seconds = SE_GetPlayerLeftTime(targetid, gVip);
     new string[64];
     SE_SecondsToDateString(seconds, string);
     format(string, sizeof(string), "VIP expires: %s", string);
